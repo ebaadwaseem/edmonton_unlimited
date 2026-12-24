@@ -10,4 +10,13 @@ export default defineConfig({
       "/api": "http://127.0.0.1:3001",
     },
   },
+  preview: {
+    host: '192.168.1.89',
+    port: 5173,
+    strictPort: true,
+    allowedHosts: ['demo.ebaad.me', 'edmonton.ebaad.me'],
+    proxy: {
+      "/api": "http://127.0.0.1:3001",
+    },
+  },
 })
